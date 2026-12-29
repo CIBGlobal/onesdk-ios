@@ -11,7 +11,7 @@ let package = Package(
             targets: ["oneSDK"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/facebook/facebook-ios-sdk.git", from: "9.0.0"),
+        .package(url: "https://github.com/facebook/facebook-ios-sdk.git", from: "19.1.0"),
         .package(url: "https://github.com/google/GoogleSignIn-iOS.git", from: "8.0.0"),
         .package(url: "https://github.com/adjust/ios_sdk.git", from: "5.4.0")
     ],
@@ -19,7 +19,7 @@ let package = Package(
         .binaryTarget(
             name: "oneSDKBranch",
             url: "https://github.com/CIBGlobal/onesdk-ios/raw/main/oneSDK.xcframework.zip",
-            checksum: "354060b13270aa6161329a092f035db3b3119592641c83714b4cdfea42eb13ff"
+            checksum: "c87f6cd1363c9e91ec734d40e80e6287b051a0420a508bcda26d3d3c6ddce152"
         ),
         .target(
             name: "oneSDK",
