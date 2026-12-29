@@ -19,7 +19,7 @@ let package = Package(
         .binaryTarget(
             name: "oneSDKBranch",
             url: "https://github.com/CIBGlobal/onesdk-ios/raw/main/oneSDK.xcframework.zip",
-            checksum: "c87f6cd1363c9e91ec734d40e80e6287b051a0420a508bcda26d3d3c6ddce152"
+            checksum: "49379f7e3179e3857c6b4a242ae4f2d86ed7f0ec34976eaeb66a9c386bf4966c"
         ),
         .target(
             name: "oneSDK",
